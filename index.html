@@ -1,80 +1,186 @@
+
 <!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071a3c">
+  <meta name="theme-color" content="#081a35">
   <meta name="description" content="Diretório oficial de contatos do Gabinete Estadual da Ordem DeMolay do Ceará — Gestão Unidos pelo Propósito 2026/2027.">
-  <title>Diretório de Contatos | Unidos pelo Propósito 2026/2027</title>
+
+  <title>Diretório de Contatos | GE-CE 2026/2027</title>
+
   <link rel="icon" href="assets/emblema.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <div class="topline"></div>
+
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#" aria-label="Início">
-        <img src="assets/emblema.webp" alt="Emblema Unidos pelo Propósito">
-        <span><strong>GABINETE ESTADUAL</strong><small>ORDEM DeMOLAY • CEARÁ</small></span>
+
+      <a class="brand" href="#" aria-label="Página inicial">
+        <img src="assets/emblema.webp" alt="Emblema do Gabinete Estadual">
+        <span>
+          <strong>GABINETE ESTADUAL</strong>
+          <small>ORDEM DeMOLAY · CEARÁ</small>
+        </span>
       </a>
-      <div class="edition">GESTÃO <b>2026/2027</b></div>
+
+      <div class="edition">
+        GESTÃO
+        <b>2026/2027</b>
+      </div>
+
     </div>
   </header>
 
   <main>
+
     <section class="hero">
       <div class="hero-glow"></div>
+
       <div class="hero-content">
-        <span class="eyebrow"><i></i> GABINETE ESTADUAL DA ORDEM DeMOLAY DO CEARÁ</span>
-        <h1>Diretório de <em>Contatos</em></h1>
-        <p>Encontre os integrantes do Gabinete Estadual e entre em contato com facilidade.</p>
-        <div class="hero-tag"><span class="tag-mark">✦</span> UNIDOS PELO PROPÓSITO <span class="tag-year">2026 — 2027</span></div>
+
+        <span class="eyebrow">
+          <i></i>
+          GABINETE ESTADUAL DA ORDEM DeMOLAY DO CEARÁ
+        </span>
+
+        <h1>
+          Diretório de
+          <em>Contatos</em>
+        </h1>
+
+        <p>
+          Uma gestão conectada por pessoas, ideias e propósitos.
+          Encontre os integrantes do Gabinete Estadual e entre em contato.
+        </p>
+
+        <div class="hero-tag">
+          <span class="tag-mark">✦</span>
+          UNIDOS PELO PROPÓSITO
+          <span class="tag-year">2026 — 2027</span>
+        </div>
+
+        <div class="hero-motto">
+          <span>UNIDOS SERVIMOS,</span>
+          <strong>PELO PROPÓSITO LIDERAMOS.</strong>
+        </div>
+
       </div>
-      <div class="hero-emblem"><img src="assets/emblema.webp" alt=""></div>
+
+      <div class="hero-emblem">
+        <img src="assets/emblema.webp" alt="Emblema da gestão Unidos pelo Propósito">
+      </div>
+
+      <div class="hero-index">GE · CEARÁ</div>
     </section>
 
     <section class="directory-wrap">
+
       <div class="intro-row">
+
         <div>
-          <span class="section-kicker">NOSSO GABINETE</span>
+          <span class="section-kicker">NOSSO GABINETE · NOSSA EQUIPE</span>
           <h2>Quem procurar?</h2>
-          <p class="muted">Pesquise pelo nome ou filtre por área de atuação.</p>
+          <p class="muted">
+            Conheça nossa equipe e encontre o contato que você precisa.
+          </p>
         </div>
-        <div class="total-box"><strong id="totalCount">28</strong><span>CONTATOS</span></div>
+
+        <div class="total-box">
+          <strong id="totalCount">28</strong>
+          <span>CONTATOS</span>
+        </div>
+
       </div>
 
       <div class="toolbar">
+
         <label class="searchbox">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
-          <input id="searchInput" type="search" placeholder="Buscar por nome, cargo ou telefone..." autocomplete="off">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m16 16 4 4"></path>
+          </svg>
+
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Buscar por nome, cargo ou telefone..."
+            autocomplete="off"
+            aria-label="Buscar contato"
+          >
+
           <kbd>/</kbd>
         </label>
-        <button class="clear-btn" id="clearBtn" type="button">Limpar filtros</button>
+
+        <button class="clear-btn" id="clearBtn" type="button">
+          Limpar filtros
+        </button>
+
       </div>
-      <nav class="category-nav" id="categoryNav" aria-label="Filtrar por categoria"></nav>
-      <div class="results-line"><span id="resultsText">Exibindo todos os integrantes</span><span class="gold-line"></span></div>
+
+      <nav
+        class="category-nav"
+        id="categoryNav"
+        aria-label="Filtrar contatos por categoria"
+      ></nav>
+
+      <div class="results-line">
+        <span id="resultsText">Exibindo todos os integrantes</span>
+        <span class="gold-line"></span>
+      </div>
+
       <div id="directory" class="directory"></div>
+
       <div id="emptyState" class="empty-state" hidden>
-        <span>⌕</span><strong>Nenhum contato encontrado</strong><p>Tente outro nome ou selecione uma categoria diferente.</p>
+        <span>⌕</span>
+        <strong>Nenhum contato encontrado</strong>
+        <p>
+          Não encontramos resultados para sua busca.
+          Experimente outro nome ou categoria.
+        </p>
       </div>
+
     </section>
 
     <section class="closing">
+
       <div class="closing-rule"></div>
-      <img src="assets/emblema.webp" alt="" aria-hidden="true">
-      <p>Mais próximos. Mais unidos. Pelo mesmo propósito.</p>
+
+      <img
+        src="assets/emblema.webp"
+        alt=""
+        aria-hidden="true"
+      >
+
+      <p>Unidos servimos, pelo Propósito lideramos.</p>
+
       <strong>UNIDOS PELO PROPÓSITO</strong>
-      <small>GABINETE ESTADUAL DA ORDEM DeMOLAY DO CEARÁ • 2026/2027</small>
+
+      <small>
+        GABINETE ESTADUAL DA ORDEM DeMOLAY DO CEARÁ
+        <span>2026/2027</span>
+      </small>
+
     </section>
+
   </main>
 
   <footer>
-    <span>© 2026/2027 Gabinete Estadual da Ordem DeMolay do Ceará</span>
+    <span>
+      © 2026/2027 · Gabinete Estadual da Ordem DeMolay do Ceará
+    </span>
+
     <span>UNIDOS PELO PROPÓSITO</span>
   </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
